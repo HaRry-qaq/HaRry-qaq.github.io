@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Junhui Chen — News</title>
+    <link>https://harry-qaq.github.io/#news</link>
+    <description>Research and academic updates from Junhui Chen.</description>
+    <language>en</language>
+    <atom:link href="https://harry-qaq.github.io/news.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Behavioral Probes for Information Flow in LLM Swarms accepted at NeurIPS 2026</title>
+      <link>https://harry-qaq.github.io/#news-neurips-2026</link>
+      <guid>https://harry-qaq.github.io/#news-neurips-2026</guid>
+      <description>September 2026. The paper was accepted at NeurIPS 2026.</description>
+    </item>
+    <item>
+      <title>Neural Scoring published in IEEE Signal Processing Letters</title>
+      <link>https://harry-qaq.github.io/#news-neural-scoring</link>
+      <guid>https://harry-qaq.github.io/#news-neural-scoring</guid>
+      <description>September 2025. Neural Scoring was published in IEEE Signal Processing Letters.</description>
+    </item>
+    <item>
+      <title>Started Ph.D. studies at BUPT</title>
+      <link>https://harry-qaq.github.io/#news-phd</link>
+      <guid>https://harry-qaq.github.io/#news-phd</guid>
+      <description>September 2025. Junhui Chen began Ph.D. studies at BUPT in a joint training program with CSLT at Tsinghua University.</description>
+    </item>
+  </channel>
+</rss>

@@ -7,6 +7,8 @@
   <title>Junhui Chen | Academic Homepage</title>
   <link rel="stylesheet" href="assets/css/main.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" type="application/rss+xml" title="Junhui Chen — News" href="news.xml">
+  <script src="assets/js/citations.js" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -49,6 +51,7 @@
             <li><a href="https://scholar.google.com/citations?user=xRR3qaoAAAAJ"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i><span>Google Scholar</span></a></li>
             <li><a href="assets/cv/Junhui-Chen-CV-EN.pdf" type="application/pdf"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i><span>CV (English)</span></a></li>
             <li><a href="assets/cv/Junhui-Chen-CV-ZH.pdf" type="application/pdf" hreflang="zh-CN"><i class="fas fa-fw fa-file-pdf" aria-hidden="true"></i><span lang="zh-CN">简历（中文）</span></a></li>
+            <li><img src="https://hits.sh/harry-qaq.github.io.svg?label=Homepage%20views" alt="Homepage views" height="20" referrerpolicy="no-referrer"></li>
           </ul>
         </div>
       </div>
@@ -65,10 +68,11 @@
 
           <section id="news" aria-labelledby="news-heading">
             <h2 class="section-title" id="news-heading"><i class="fas fa-bell section-icon" aria-hidden="true"></i> News</h2>
+            <a class="news-feed-link" href="news.xml" type="application/rss+xml" aria-label="Subscribe to News via RSS"><i class="fas fa-rss" aria-hidden="true"></i> RSS</a>
             <ul class="dated-list">
-              <li><time datetime="2026-09">2026.09</time><span>Our paper <a href="#paper-llm-swarms">Behavioral Probes for Information Flow in LLM Swarms</a> was accepted at NeurIPS 2026.</span></li>
-              <li><time datetime="2025-09">2025.09</time><span><a href="#paper-neural-scoring">Neural Scoring</a> was published in IEEE Signal Processing Letters.</span></li>
-              <li><time datetime="2025-09">2025.09</time><span>I began my Ph.D. studies at BUPT in a joint training program with CSLT at Tsinghua University.</span></li>
+              <li id="news-neurips-2026"><time datetime="2026-09">2026.09</time><span>Our paper <a href="#paper-llm-swarms">Behavioral Probes for Information Flow in LLM Swarms</a> was accepted at NeurIPS 2026.</span></li>
+              <li id="news-neural-scoring"><time datetime="2025-09">2025.09</time><span><a href="#paper-neural-scoring">Neural Scoring</a> was published in IEEE Signal Processing Letters.</span></li>
+              <li id="news-phd"><time datetime="2025-09">2025.09</time><span>I began my Ph.D. studies at BUPT in a joint training program with CSLT at Tsinghua University.</span></li>
             </ul>
           </section>
 
@@ -86,7 +90,22 @@
                   <h3><a href="https://arxiv.org/abs/2610.25966">Behavioral Probes for Information Flow in LLM Swarms</a></h3>
                   <p class="paper-authors"><strong>Junhui Chen</strong>, Yu Zhang, Lantian Li, Dong Wang</p>
                   <p class="paper-summary">Behavioral probes measure how LLM agents use information from other agents and help guide swarm structure optimization.</p>
-                  <p class="paper-links"><a href="https://arxiv.org/abs/2610.25966">arXiv</a></p>
+                  <div class="paper-links">
+                    <a href="https://arxiv.org/abs/2610.25966">arXiv</a>
+                    <details class="paper-citation">
+                      <summary>BibTeX</summary>
+                      <pre><code>@misc{chen2026behavioral,
+  author        = {Junhui Chen and Yu Zhang and Lantian Li and Dong Wang},
+  title         = {Behavioral Probes for Information Flow in {LLM} Swarms},
+  year          = {2026},
+  eprint        = {2610.25966},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2610.25966}
+}</code></pre>
+                      <button class="copy-citation" type="button" hidden>Copy BibTeX</button>
+                      <span class="citation-status" role="status"></span>
+                    </details>
+                  </div>
                 </div>
               </li>
               <li class="paper-box" id="paper-neural-scoring">
@@ -100,7 +119,24 @@
                   <h3><a href="https://doi.org/10.1109/LSP.2025.3605293">Neural Scoring: A Refreshed End-to-End Approach for Speaker Verification in Complex Conditions</a></h3>
                   <p class="paper-authors">Wan Lin, <strong>Junhui Chen</strong>, Tianhao Wang, Zhenyu Zhou, Lantian Li, Dong Wang</p>
                   <p class="paper-summary">A Transformer estimates whether the enrolled speaker appears in test audio with noise or overlapping speech.</p>
-                  <p class="paper-links"><a href="https://doi.org/10.1109/LSP.2025.3605293">Paper</a> <a href="https://arxiv.org/abs/2410.16428">arXiv</a></p>
+                  <div class="paper-links">
+                    <a href="https://doi.org/10.1109/LSP.2025.3605293">Paper</a>
+                    <a href="https://arxiv.org/abs/2410.16428">arXiv</a>
+                    <details class="paper-citation">
+                      <summary>BibTeX</summary>
+                      <pre><code>@article{lin2025neural,
+  author  = {Wan Lin and Junhui Chen and Tianhao Wang and Zhenyu Zhou and Lantian Li and Dong Wang},
+  title   = {Neural Scoring: A Refreshed End-to-End Approach for Speaker Verification in Complex Conditions},
+  journal = {IEEE Signal Processing Letters},
+  year    = {2025},
+  volume  = {32},
+  pages   = {3575--3579},
+  doi     = {10.1109/LSP.2025.3605293}
+}</code></pre>
+                      <button class="copy-citation" type="button" hidden>Copy BibTeX</button>
+                      <span class="citation-status" role="status"></span>
+                    </details>
+                  </div>
                 </div>
               </li>
               <li class="paper-box" id="paper-distribution-alignment">
@@ -114,7 +150,22 @@
                   <h3><a href="https://cmsworkshops.com/ICASSP2024/view_paper.php?PaperNum=7025">An Investigation of Distribution Alignment in Multi-Genre Speaker Recognition</a></h3>
                   <p class="paper-authors">Zhenyu Zhou, <strong>Junhui Chen</strong>, Namin Wang, Lantian Li, Dong Wang</p>
                   <p class="paper-summary">A comparison of methods for aligning speaker representations across recording genres on CN-Celeb.</p>
-                  <p class="paper-links"><a href="https://arxiv.org/abs/2309.14158">arXiv</a></p>
+                  <div class="paper-links">
+                    <a href="https://arxiv.org/abs/2309.14158">arXiv</a>
+                    <details class="paper-citation">
+                      <summary>BibTeX</summary>
+                      <pre><code>@inproceedings{zhou2024distribution,
+  author    = {Zhenyu Zhou and Junhui Chen and Namin Wang and Lantian Li and Dong Wang},
+  title     = {An Investigation of Distribution Alignment in Multi-Genre Speaker Recognition},
+  booktitle = {2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  year      = {2024},
+  pages     = {11596--11600},
+  doi       = {10.1109/ICASSP48485.2024.10448178}
+}</code></pre>
+                      <button class="copy-citation" type="button" hidden>Copy BibTeX</button>
+                      <span class="citation-status" role="status"></span>
+                    </details>
+                  </div>
                 </div>
               </li>
               <li class="paper-box" id="paper-adversarial-augmentation">
@@ -128,7 +179,22 @@
                   <h3><a href="https://arxiv.org/abs/2402.02699">Adversarial Data Augmentation for Robust Speaker Verification</a></h3>
                   <p class="paper-authors">Zhenyu Zhou, <strong>Junhui Chen</strong>, Namin Wang, Lantian Li, Dong Wang</p>
                   <p class="paper-summary">An auxiliary augmentation classifier helps train speaker embeddings that are less sensitive to the type of data augmentation.</p>
-                  <p class="paper-links"><a href="https://arxiv.org/abs/2402.02699">arXiv</a></p>
+                  <div class="paper-links">
+                    <a href="https://arxiv.org/abs/2402.02699">arXiv</a>
+                    <details class="paper-citation">
+                      <summary>BibTeX</summary>
+                      <pre><code>@inproceedings{zhou2023adversarial,
+  author    = {Zhenyu Zhou and Junhui Chen and Namin Wang and Lantian Li and Dong Wang},
+  title     = {Adversarial Data Augmentation for Robust Speaker Verification},
+  booktitle = {Proceedings of the 2023 9th International Conference on Communication and Information Processing},
+  year      = {2023},
+  pages     = {226--230},
+  doi       = {10.1145/3638884.3638917}
+}</code></pre>
+                      <button class="copy-citation" type="button" hidden>Copy BibTeX</button>
+                      <span class="citation-status" role="status"></span>
+                    </details>
+                  </div>
                 </div>
               </li>
               <li class="paper-box" id="paper-symbolic-music">
@@ -142,7 +208,24 @@
                   <h3><a href="https://www.isca-archive.org/interspeech_2023/wei23c_interspeech.html">A Multi-Scale Attentive Transformer for Multi-Instrument Symbolic Music Generation</a></h3>
                   <p class="paper-authors">Xipin Wei, <strong>Junhui Chen</strong>, Zirui Zheng, Li Guo, Lantian Li, Dong Wang</p>
                   <p class="paper-summary">A multi-scale Transformer combines note-, bar-, and track-level representations for multi-instrument symbolic music generation.</p>
-                  <p class="paper-links"><a href="https://www.isca-archive.org/interspeech_2023/wei23c_interspeech.html">Paper</a> <a href="https://github.com/HaRry-qaq/MSAT">Code</a> <a href="msat/">Demo</a></p>
+                  <div class="paper-links">
+                    <a href="https://www.isca-archive.org/interspeech_2023/wei23c_interspeech.html">Paper</a>
+                    <a href="https://github.com/HaRry-qaq/MSAT">Code</a>
+                    <a href="msat/">Demo</a>
+                    <details class="paper-citation">
+                      <summary>BibTeX</summary>
+                      <pre><code>@inproceedings{wei23c_interspeech,
+  author    = {Xipin Wei and Junhui Chen and Zirui Zheng and Li Guo and Lantian Li and Dong Wang},
+  title     = {A Multi-Scale Attentive Transformer for Multi-Instrument Symbolic Music Generation},
+  booktitle = {Interspeech 2023},
+  year      = {2023},
+  pages     = {5391--5395},
+  doi       = {10.21437/Interspeech.2023-1626}
+}</code></pre>
+                      <button class="copy-citation" type="button" hidden>Copy BibTeX</button>
+                      <span class="citation-status" role="status"></span>
+                    </details>
+                  </div>
                 </div>
               </li>
             </ol>

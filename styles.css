@@ -83,6 +83,14 @@ a:focus-visible { outline: 2px solid #7e1a6b; outline-offset: 3px; }
   text-align: center;
 }
 
+#news { position: relative; }
+.news-feed-link {
+  position: absolute;
+  inset-block-start: .2em;
+  inset-inline-end: 0;
+  font-size: .9em;
+}
+
 .page__content .dated-list,
 .page__content .papers { margin: 0; padding: 0; list-style: none; }
 
@@ -175,14 +183,46 @@ a:focus-visible { outline: 2px solid #7e1a6b; outline-offset: 3px; }
 .paper-box .paper-summary { color: #59545b; }
 .paper-box .paper-links { display: flex; flex-wrap: wrap; gap: .35em .55em; }
 
-.paper-links a {
+.paper-links a,
+.paper-citation summary,
+.copy-citation {
   padding: .1em .5em;
   border: 1px solid #e1dce1;
   border-radius: .2em;
   font-weight: 650;
 }
 
-.paper-links a:hover, .paper-links a:focus-visible { border-color: #7e1a6b; }
+.paper-links a:hover,
+.paper-links a:focus-visible,
+.paper-citation summary:hover,
+.copy-citation:hover { border-color: #7e1a6b; }
+
+.paper-citation { min-width: 0; }
+.paper-citation[open] { flex-basis: 100%; }
+.paper-citation summary { display: inline-block; cursor: pointer; }
+.paper-citation summary::-webkit-details-marker { display: none; }
+.paper-citation pre {
+  margin: .5em 0;
+  padding: .65em;
+  border: 1px solid #e1dce1;
+  border-radius: .2em;
+  background: #f7f5f7;
+  color: #494e52;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.copy-citation {
+  background: white;
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: pointer;
+}
+
+.paper-citation summary:focus-visible,
+.copy-citation:focus-visible { outline: 2px solid #7e1a6b; outline-offset: 3px; }
+.citation-status { margin-inline-start: .35em; }
 
 @media (max-width: 63.99em) {
   .sidebar .profile_box { align-items: flex-start; }
