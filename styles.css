@@ -51,7 +51,7 @@ a:focus-visible { outline: 2px solid #7e1a6b; outline-offset: 3px; }
 .sidebar .profile-school { text-wrap: balance; }
 .sidebar .profile-emails { white-space: nowrap; }
 .sidebar .profile-facts .profile-emails a { display: inline; }
-.sidebar .views-badge { display: block; width: auto; height: 14px; }
+.sidebar .views-badge { display: block; width: auto; height: 17px; }
 
 .sidebar .profile-facts a,
 .page__content a:not(.btn) { color: inherit; text-decoration: none; }
